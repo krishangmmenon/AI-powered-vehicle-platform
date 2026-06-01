@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+mlruns/
+*.log
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.json
+data/processed/*.csv
+
